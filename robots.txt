@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yutan0565.github.io/ai-content-lab/sitemap.xml

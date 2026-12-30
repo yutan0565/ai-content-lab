@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI · 자동화 허브 — AI Content Lab</title>
+<meta name="description" content="멀티 AI 비동기 협업 규약, 노션 공용 규약·변경 원장, 증분 동기화, 인계 큐, 생활 자동화와 개발 생산성 환경을 직접 설계하고 운영한 기록을 모았습니다. 설계 이유와 시행착오를 표로 정리합니다.">
+<link rel="canonical" href="https://yutan0565.github.io/ai-content-lab/ai/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Content Lab">
+<meta property="og:title" content="AI · 자동화 허브 — AI Content Lab">
+<meta property="og:description" content="멀티 AI 비동기 협업 규약, 노션 공용 규약·변경 원장, 증분 동기화, 인계 큐, 생활 자동화와 개발 생산성 환경을 직접 설계하고 운영한 기록을 모았습니다. 설계 이유와 시행착오를 표로 정리합니다.">
+<meta property="og:url" content="https://yutan0565.github.io/ai-content-lab/ai/">
+<meta property="og:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "AI · 자동화 허브",
+  "url": "https://yutan0565.github.io/ai-content-lab/ai/",
+  "inLanguage": "ko-KR",
+  "isPartOf": { "@type": "WebSite", "name": "AI Content Lab", "url": "https://yutan0565.github.io/ai-content-lab/" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://yutan0565.github.io/ai-content-lab/" },
+      { "@type": "ListItem", "position": 2, "name": "AI", "item": "https://yutan0565.github.io/ai-content-lab/ai/" }
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap wide">
+    <a class="brand" href="../">AI Content <span>Lab</span></a>
+    <nav class="site-nav" aria-label="허브">
+      <a href="./" aria-current="page">AI</a>
+      <a href="../gear/">GEAR</a>
+      <a href="../log/">LOG</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="article">
+  <div class="wrap wide">
+    <ol class="breadcrumb" aria-label="위치">
+      <li><a href="../">홈</a></li>
+      <li>AI</li>
+    </ol>
+    <div class="hero" style="padding-bottom:8px">
+      <span class="eyebrow">01 · 주력 허브</span>
+      <h1>AI · 자동화</h1>
+      <p class="lead">여러 AI 비서가 같은 공간에서 일하고, 노션이 생활 기록의 허브가 되고, 개발 환경이 스스로 굴러가게 만든 기록입니다. 설계 이유와 실제로 어긋났던 부분을 함께 남깁니다.</p>
+    </div>
+
+    <section aria-labelledby="core">
+      <h2 class="section-title" id="core">핵심 글</h2>
+      <ul class="post-list">
+        <li class="post-card">
+          <a href="multi-ai-notion-protocol/">
+            <span class="kicker">첫 번째 글 · 시스템 설계</span>
+            <h3>AI 비서 4개를 노션 하나로 묶은 멀티 AI 에이전트 공용 규약 설계기</h3>
+            <p>작성자 태그·비파괴 편집·증분 동기화·인계 큐·보안 금지 목록. 규약 5원칙, 표준 메타 블록, 3줄 온보딩, 4단계 인계 절차와 운영 중의 시행착오까지 정리했습니다.</p>
+            <span class="meta">2026-12-30 · 약 9분</span>
+          </a>
+        </li>
+        <li class="post-card soon">
+          <span class="kicker">준비 중</span>
+          <h3>AI 비서에게 일을 넘기는 방법 — 4단계 인계 큐 운영기</h3>
+          <p>권한·도구 한계로 막힌 일을 다른 AI로 넘기고 상태를 추적한 사례를 정리합니다.</p>
+        </li>
+        <li class="post-card soon">
+          <span class="kicker">준비 중</span>
+          <h3>개인 지식 아카이브를 코드로 동기화하기 — 커서 기반 증분 반영</h3>
+          <p>변경분만 읽어 반영하는 동기화 스크립트와 실패 재시도 큐 설계.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="topics">
+      <h2 class="section-title" id="topics">다루는 주제</h2>
+      <ul class="pill-list">
+        <li>멀티 AI 비동기 협업</li>
+        <li>노션 공용 규약·변경 원장</li>
+        <li>증분(Delta) 동기화</li>
+        <li>AI 인계(Handoff) 큐</li>
+        <li>생활 자동화·예약 작업</li>
+        <li>개발 생산성 환경</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="policy">
+      <h2 class="section-title" id="policy">이 허브의 작성 원칙</h2>
+      <div class="card">
+        <ul style="margin:0;padding-left:18px">
+          <li>실제로 운영 중인 구조만 씁니다. 예시는 예시라고 표시합니다.</li>
+          <li>설계와 결과를 구분하고, 숫자는 직접 운영 기록에서 가져옵니다.</li>
+          <li>외부에 공개하면 안 되는 개인·조직 정보와 내부 운영 정보는 처음부터 적지 않습니다.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wide">
+    <nav aria-label="바닥글">
+      <a href="../">홈</a>
+      <a href="./">AI 허브</a>
+      <a href="../gear/">GEAR 허브</a>
+      <a href="../log/">LOG 허브</a>
+    </nav>
+    <span>© 2026 AI Content Lab</span>
+  </div>
+</footer>
+</body>
+</html>
