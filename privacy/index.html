@@ -10,11 +10,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Content Lab">
 <meta property="og:title" content="개인정보처리방침 — AI Content Lab">
-<meta property="og:description" content="AI Content Lab 개인정보처리방침입니다. Google Analytics 4(GA4) 익명 방문 통계 수집과 쿠키 거부 방법을 안내합니다.">
+<meta property="og:description" content="AI Content Lab 개인정보처리방침입니다. Google Analytics 4(GA4)로 방문자 수·페이지 조회·체류시간 등 익명 통계를 수집하며, 쿠키 거부 방법과 향후 광고 도구 도입 시 안내를 포함합니다.">
 <meta property="og:url" content="https://yutan0565.github.io/ai-content-lab/privacy/">
 <meta property="og:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="개인정보처리방침 — AI Content Lab">
+<meta name="twitter:description" content="AI Content Lab 개인정보처리방침입니다. Google Analytics 4(GA4)로 방문자 수·페이지 조회·체류시간 등 익명 통계를 수집하며, 쿠키 거부 방법과 향후 광고 도구 도입 시 안내를 포함합니다.">
+<meta name="twitter:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
+<link rel="alternate" type="application/rss+xml" title="AI Content Lab" href="https://yutan0565.github.io/ai-content-lab/rss.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/style.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-00ZTC00MZP"></script>
@@ -22,7 +28,6 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-00ZTC00MZP');
 </script>
 <script type="application/ld+json">
@@ -49,9 +54,9 @@
   <div class="wrap wide">
     <a class="brand" href="../">AI Content <span>Lab</span></a>
     <nav class="site-nav" aria-label="허브">
-      <a href="../ai/">AI</a>
-      <a href="../gear/">GEAR</a>
-      <a href="../log/">LOG</a>
+      <a href="../ai/" data-hub="ai">AI</a>
+      <a href="../gear/" data-hub="gear">GEAR</a>
+      <a href="../log/" data-hub="log">LOG</a>
     </nav>
   </div>
 </header>
@@ -120,18 +125,19 @@
   <div class="wrap wide">
     <nav aria-label="바닥글">
       <a href="../">홈</a>
-      <a href="../ai/">AI 허브</a>
-      <a href="../gear/">GEAR 허브</a>
-      <a href="../log/">LOG 허브</a>
-      <a href="../sitemap.xml">사이트맵</a>
+      <a href="../ai/">AI</a>
+      <a href="../gear/">GEAR</a>
+      <a href="../log/">LOG</a>
+      <a href="../rss.xml">RSS</a>
     </nav>
     <nav aria-label="정책 페이지">
       <a href="../about/">소개</a>
-      <a href="./">개인정보처리방침</a>
-      <a href="../contact/">문의</a>
       <a href="../disclosure/">제휴 고지</a>
+      <a href="../privacy/">개인정보처리방침</a>
+      <a href="../contact/">문의</a>
     </nav>
-    <span>© 2026 AI Content Lab · 직접 경험과 측정을 기반으로 AI 보조로 작성합니다.</span>
+    <span class="footer-tagline">AI Content Lab — BUILD · WEAR · TRAVEL · 직접 경험과 측정을 기반으로 AI 보조로 작성합니다.</span>
+    <span>© 2026 AI Content Lab</span>
   </div>
 </footer>
 </body>

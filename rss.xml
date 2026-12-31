@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>AI Content Lab</title>
+    <link>https://yutan0565.github.io/ai-content-lab/</link>
+    <description>AI 자동화 실험, 아메카지 제품 실착·실측, 여행 준비 과정을 직접 겪은 대로 기록하는 개인 매거진.</description>
+    <language>ko-KR</language>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <atom:link href="https://yutan0565.github.io/ai-content-lab/rss.xml" rel="self" type="application/rss+xml" />
+    <generator>ai-content-lab build_rss.py v1.0.0</generator>
+    <item>
+      <title>5명이서 오사카에 가려니 숙소부터 달랐다 — AI와 함께 준비한 3일 여행</title>
+      <link>https://yutan0565.github.io/ai-content-lab/log/ai-osaka-5-group-trip-guide/</link>
+      <guid isPermaLink="true">https://yutan0565.github.io/ai-content-lab/log/ai-osaka-5-group-trip-guide/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:45:00 +0900</pubDate>
+      <category>LOG</category>
+      <description>다섯 명이 2027년 2월 오사카 3일 여행을 준비하며 숙소부터 의견이 갈려 후보 10여 곳을 직접 비교했다. 권역별 2박 가격과 무료 취소 조건, 한일 면세 가격표와 매장 영업시간, 2/20 USJ·자유 일정 분할 동선, 출발 전 남은 숙제를 정리했다.</description>
+    </item>
+    <item>
+      <title>AI 비서 4개에게 노션을 같이 쓰게 했더니 생긴 문제들</title>
+      <link>https://yutan0565.github.io/ai-content-lab/ai/multi-ai-notion-protocol/</link>
+      <guid isPermaLink="true">https://yutan0565.github.io/ai-content-lab/ai/multi-ai-notion-protocol/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0900</pubDate>
+      <category>AI</category>
+      <description>AI 비서 4개에게 노션 한 곳을 같이 쓰게 했더니 두 비서가 같은 페이지를 고치며 기록이 덮어써졌다. 이 문제를 막으려고 직접 만든 공용 규약 5원칙, 변경 원장, 3줄 온보딩, 4단계 인계 큐와 운영 수치를 실제로 굴려 본 기록이다.</description>
+    </item>
+  </channel>
+</rss>

@@ -3,18 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GEAR · 실측 허브 — AI Content Lab</title>
-<meta name="description" content="아메카지 의류·소품의 실측값과 소재, 헤리티지, 가격을 같은 기준으로 비교합니다. 히콕 벨트 폭 비교, 셀비지 데님 실측, 중고 시세와 수선 기록처럼 직접 구매·착용·반품한 기록과 판매처 표기 실측을 구분해 정리합니다.">
+<title>GEAR · 실착 리뷰 — AI Content Lab</title>
+<meta name="description" content="직접 사서 입어 본 전신 착장, 옷 자체의 실측·소재·봉제를 다룬 디테일 리뷰, 매장에서 비교하고 구매한 오프라인 스토어 리뷰를 서로 링크로 잇는 GEAR 허브입니다.">
 <link rel="canonical" href="https://yutan0565.github.io/ai-content-lab/gear/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Content Lab">
-<meta property="og:title" content="GEAR · 실측 허브 — AI Content Lab">
-<meta property="og:description" content="아메카지 의류·소품의 실측값과 소재, 헤리티지, 가격을 같은 기준으로 비교합니다. 히콕 벨트 폭 비교, 셀비지 데님 실측, 중고 시세와 수선 기록처럼 직접 구매·착용·반품한 기록과 판매처 표기 실측을 구분해 정리합니다.">
+<meta property="og:title" content="GEAR · 실착 리뷰 — AI Content Lab">
+<meta property="og:description" content="직접 사서 입어 본 전신 착장, 옷 자체의 실측·소재·봉제를 다룬 디테일 리뷰, 매장에서 비교하고 구매한 오프라인 스토어 리뷰를 서로 링크로 잇는 GEAR 허브입니다.">
 <meta property="og:url" content="https://yutan0565.github.io/ai-content-lab/gear/">
 <meta property="og:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GEAR · 실착 리뷰 — AI Content Lab">
+<meta name="twitter:description" content="직접 사서 입어 본 전신 착장, 옷 자체의 실측·소재·봉제를 다룬 디테일 리뷰, 매장에서 비교하고 구매한 오프라인 스토어 리뷰를 서로 링크로 잇는 GEAR 허브입니다.">
+<meta name="twitter:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
+<link rel="alternate" type="application/rss+xml" title="AI Content Lab" href="https://yutan0565.github.io/ai-content-lab/rss.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/style.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-00ZTC00MZP"></script>
@@ -22,22 +28,35 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-00ZTC00MZP');
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "GEAR · 실측 허브",
+  "name": "GEAR · 실착 리뷰",
   "url": "https://yutan0565.github.io/ai-content-lab/gear/",
   "inLanguage": "ko-KR",
-  "isPartOf": { "@type": "WebSite", "name": "AI Content Lab", "url": "https://yutan0565.github.io/ai-content-lab/" },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "AI Content Lab",
+    "url": "https://yutan0565.github.io/ai-content-lab/"
+  },
   "breadcrumb": {
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://yutan0565.github.io/ai-content-lab/" },
-      { "@type": "ListItem", "position": 2, "name": "GEAR", "item": "https://yutan0565.github.io/ai-content-lab/gear/" }
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://yutan0565.github.io/ai-content-lab/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "GEAR",
+        "item": "https://yutan0565.github.io/ai-content-lab/gear/"
+      }
     ]
   }
 }
@@ -49,50 +68,101 @@
   <div class="wrap wide">
     <a class="brand" href="../">AI Content <span>Lab</span></a>
     <nav class="site-nav" aria-label="허브">
-      <a href="../ai/">AI</a>
-      <a href="./" aria-current="page">GEAR</a>
-      <a href="../log/">LOG</a>
+      <a href="../ai/" data-hub="ai">AI</a>
+      <a href="../gear/" data-hub="gear" aria-current="page">GEAR</a>
+      <a href="../log/" data-hub="log">LOG</a>
     </nav>
   </div>
 </header>
 
-<main id="main" class="article">
-  <div class="wrap wide">
+<main id="main" class="article hub-page" style="--accent:var(--gear);--accent-soft:var(--gear-soft)">
+  <div class="wrap article-col">
     <ol class="breadcrumb" aria-label="위치">
       <li><a href="../">홈</a></li>
       <li>GEAR</li>
     </ol>
-    <div class="hero" style="padding-bottom:8px">
-      <span class="eyebrow">02 · 제품 실측 허브</span>
-      <h1>GEAR · 아메카지 실측</h1>
-      <p class="lead">브랜드 이미지보다 실측값·소재·봉제·가격으로 비교합니다. 직접 구매·착용·반품한 기록과 판매처 표기 실측을 구분해 올립니다.</p>
-    </div>
 
-    <section aria-labelledby="core">
-      <h2 class="section-title" id="core">핵심 글</h2>
-      <ul class="post-list">
-        <li class="post-card">
-          <a href="amekaji-selvedge-belt-sizing-guide/">
-            <span class="kicker">첫 번째 글 · 실측 가이드</span>
-            <h3>히콕 벨트 2.5cm는 왜 안 맞았나 — 벨트 폭과 셀비지 데님 실측 사이즈 가이드</h3>
-            <p>벨트 폭 2.5cm 반품 기록, 데님 허리·앞 밑위·밑단 실측 4값, 상의 기장 69cm 기준, 보유·실착 확인 아이템 개별 기록, 벨트 3종·데님 4종 비교표(보유·미보유 구분)와 구매 전 체크리스트 3항목.</p>
-            <span class="meta">2026-12-30 · 약 8분</span>
-          </a>
-        </li>
+    <header class="article-head">
+      <div class="card-line">
+        <span class="cat-chip cat-gear">GEAR · 실착 리뷰</span>
+        <span class="kicker k-gear">FIELD REVIEW</span>
+        <span class="read-time">첫 글 준비 중</span>
+      </div>
+      <h1>GEAR · 실착 리뷰</h1>
+      <p class="subtitle">직접 사서 입어 보고, 매장에서 돌아다니며 비교한 옷 이야기. 전신 착장 · 옷 디테일 · 오프라인 스토어, 세 갈래로 쓰고 서로 링크로 잇습니다.</p>
+    </header>
+
+    <figure class="article-figure article-figure-lead is-square">
+      <img src="../assets/gear-fullcount-1201-tag-brand.webp" width="600" height="600" alt="풀카운트 1201 US Army Chino 34W 서지그린의 브랜드 택 사진. FULL COUNT THE JEANS MAKER ESTABLISHED 1993 문구가 보인다." loading="eager" fetchpriority="high" decoding="async">
+      <figcaption>보유 아이템의 실제 제품·택 사진. GEAR 글은 이렇게 직접 찍은 제품·착장 사진과 함께 엽니다. (직접 촬영 · 2026-12-30)</figcaption>
+    </figure>
+
+    <aside class="key-box k-gear">
+      <h2>세 갈래 리뷰는 이렇게 이어집니다</h2>
+      <p>같은 옷이라도 착장·디테일·스토어 세 각도에서 쓰고, 글끼리 서로 링크합니다. 한 글을 읽고 나면 그 옷의 다른 기록으로 바로 이어집니다.</p>
+      <ul>
+        <li><strong>전신 착장 리뷰</strong> — 무엇을 입었고 어떻게 맞는지. 착장 글은 그 옷의 <strong>옷 디테일 리뷰</strong>와 구매한 <strong>오프라인 스토어 리뷰</strong>로 링크합니다.</li>
+        <li><strong>옷 디테일 리뷰</strong> — 한 아이템의 실측·소재·봉제·택·수선·세탁 후 변화. 디테일 글은 그 옷을 입은 <strong>전신 착장 리뷰</strong>와 <strong>오프라인 스토어 리뷰</strong>로 링크합니다.</li>
+        <li><strong>오프라인 스토어 리뷰</strong> — 어느 매장에서 무엇을 비교하고 샀는지, 영업시간·시착·수선·면세. 스토어 글은 거기서 산 아이템의 <strong>옷 디테일 리뷰</strong>와 <strong>전신 착장 리뷰</strong>로 링크합니다.</li>
       </ul>
+      <p style="margin-bottom:0"><strong>연결 구조</strong> — 전신 착장 리뷰 ↔ 옷 디테일 리뷰 ↔ 오프라인 스토어 리뷰</p>
+    </aside>
+
+    <section aria-labelledby="tracks-h">
+      <h2 id="tracks-h" class="section-title" style="font-size:21px;margin:44px 0 4px">세 갈래 리뷰</h2>
+
+      <article class="gear-item">
+        <span class="badge neutral">발행 예정</span><span class="badge neutral">트랙 1</span>
+        <h3>전신 착장 리뷰 — 입어 본 그대로의 핏</h3>
+        <p class="item-sub">전신 착장 · 실제로 입은 날과 조합</p>
+        <p>실제로 입어 보고 나온 핏과 사이즈감을 전신 착장 사진과 함께 남깁니다. 상의·하의·신발을 어떻게 조합했는지, 하루 입어 보고 느낀 점은 어땠는지 적습니다. 이 글에서 입은 옷의 디테일 리뷰와 구매한 매장의 오프라인 스토어 리뷰로 링크합니다.</p>
+        <p><strong>링크 방향</strong> — 이 착장 글 → 옷 디테일 리뷰 · 오프라인 스토어 리뷰</p>
+      </article>
+
+      <article class="gear-item">
+        <span class="badge neutral">발행 예정</span><span class="badge neutral">트랙 2</span>
+        <h3>옷 디테일 리뷰 — 한 아이템을 깊게</h3>
+        <p class="item-sub">실측 · 소재 · 봉제 · 택 · 수선 · 세탁 후 변화</p>
+        <p>한 벌을 깊게 봅니다. 직접 잰 실측값, 소재와 봉제, 택과 라벨, 수선 기록, 세탁 후 변화를 표로 정리합니다. 이 옷을 입은 전신 착장 리뷰와 그 옷을 산 오프라인 스토어 리뷰로 링크합니다.</p>
+        <p><strong>링크 방향</strong> — 이 디테일 글 → 전신 착장 리뷰 · 오프라인 스토어 리뷰</p>
+      </article>
+
+      <article class="gear-item">
+        <span class="badge neutral">발행 예정</span><span class="badge neutral">트랙 3</span>
+        <h3>오프라인 스토어 리뷰 — 매장에서 비교하고 산 기록</h3>
+        <p class="item-sub">매장 위치 · 영업시간 · 시착 비교 · 구매·수선·면세</p>
+        <p>매장을 돌아다니며 옷을 비교하고 구매한 과정을 남깁니다. 어느 매장에 언제 갔는지, 무엇을 시착해 비교했는지, 구매·수선·면세는 어떻게 진행됐는지 정리합니다. 거기서 산 아이템의 옷 디테일 리뷰와 그 옷의 전신 착장 리뷰로 링크합니다.</p>
+        <p><strong>링크 방향</strong> — 이 스토어 글 → 옷 디테일 리뷰 · 전신 착장 리뷰</p>
+      </article>
     </section>
 
-    <section aria-labelledby="topics">
-      <h2 class="section-title" id="topics">다루는 주제</h2>
-      <ul class="pill-list">
-        <li>히콕 벨트</li>
-        <li>셀비지 데님 실측</li>
-        <li>소재·봉제</li>
-        <li>헤리티지</li>
-        <li>중고 시세 비교</li>
-        <li>수선·기장</li>
-      </ul>
+    <section aria-labelledby="photos-h">
+      <h2 id="photos-h" class="section-title" style="font-size:21px;margin:44px 0 4px">보유 아이템 실제 제품 사진</h2>
+      <div class="photo-grid">
+        <figure>
+          <img src="../assets/gear-fullcount-1201-tag-unipair.webp" width="600" height="600" loading="lazy" decoding="async" alt="풀카운트 1201 US Army Chino 34W 서지그린의 유니페어 택. Lot 1201, Size 34, COTTON 100%, MADE IN JAPAN 표기.">
+          <figcaption>풀카운트 1201 US Army Chino 34W 서지그린 — 유니페어 택. (직접 촬영, 2026-12-30)</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/gear-levis-blue-marker.webp" width="600" height="600" loading="lazy" decoding="async" alt="리바이스 블루 데님의 가죽 패치와 MARKER LOOSE 32/32 택 사진.">
+          <figcaption>리바이스 블루 데님 MARKER LOOSE W32 L32 — 가죽 패치와 택. (직접 촬영, 2026-12-30)</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/gear-levis-black-lsc.webp" width="600" height="600" loading="lazy" decoding="async" alt="리바이스 블랙 데님의 가죽 패치 W34 L32와 LSC · JAPANESE FABRIC 택 사진.">
+          <figcaption>리바이스 블랙 데님 LSC W34 L32 — 가죽 패치와 JAPANESE FABRIC 태그. (직접 촬영, 2026-12-30)</figcaption>
+        </figure>
+      </div>
+      <p class="note-box">옷 글은 실제 착장·제품 사진이 있을 때만 발행합니다. 얼굴·번호판·영수증이 보이는 컷은 쓰지 않고, 실착 사진이 준비된 아이템부터 첫 글을 엽니다.</p>
     </section>
+
+    <aside class="key-box k-gear">
+      <h2>이 허브의 작성 원칙</h2>
+      <ul>
+        <li>직접 사서 입어 본 기록만 씁니다. 시착만 해 본 것과 미보유 후보는 '미보유'로 구분합니다.</li>
+        <li>실측값은 직접 잰 값, 판매처 표기, AI 개념도를 구분해 표시합니다.</li>
+        <li>제휴 링크가 생기면 글 첫 부분에 고지합니다. 지금은 제휴 링크가 없습니다.</li>
+      </ul>
+    </aside>
   </div>
 </main>
 
@@ -100,16 +170,18 @@
   <div class="wrap wide">
     <nav aria-label="바닥글">
       <a href="../">홈</a>
-      <a href="../ai/">AI 허브</a>
-      <a href="./">GEAR 허브</a>
-      <a href="../log/">LOG 허브</a>
+      <a href="../ai/">AI</a>
+      <a href="../gear/">GEAR</a>
+      <a href="../log/">LOG</a>
+      <a href="../rss.xml">RSS</a>
     </nav>
     <nav aria-label="정책 페이지">
       <a href="../about/">소개</a>
+      <a href="../disclosure/">제휴 고지</a>
       <a href="../privacy/">개인정보처리방침</a>
       <a href="../contact/">문의</a>
-      <a href="../disclosure/">제휴 고지</a>
     </nav>
+    <span class="footer-tagline">AI Content Lab — BUILD · WEAR · TRAVEL · 직접 경험과 측정을 기반으로 AI 보조로 작성합니다.</span>
     <span>© 2026 AI Content Lab</span>
   </div>
 </footer>

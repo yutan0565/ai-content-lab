@@ -3,18 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LOG · 생활 시스템 허브 — AI Content Lab</title>
-<meta name="description" content="차량 유지관리 실비용, 소모품 교체 주기, 광고 메일 정리, 계정 인벤토리처럼 매일 굴러가는 생활 시스템의 실사용 기록입니다. 차량번호·주소·계정 정보 같은 식별 정보는 싣지 않습니다.">
+<title>LOG · 여행 저널 — AI Content Lab</title>
+<meta name="description" content="다섯 명이 함께 준비한 2027년 2월 오사카 3일 여행처럼, 여러 사람의 조건을 맞춰 굴러가는 준비 과정과 다녀온 뒤의 기록을 남기는 LOG 여행 저널 허브입니다.">
 <link rel="canonical" href="https://yutan0565.github.io/ai-content-lab/log/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Content Lab">
-<meta property="og:title" content="LOG · 생활 시스템 허브 — AI Content Lab">
-<meta property="og:description" content="차량 유지관리 실비용, 소모품 교체 주기, 광고 메일 정리, 계정 인벤토리처럼 매일 굴러가는 생활 시스템의 실사용 기록입니다. 차량번호·주소·계정 정보 같은 식별 정보는 싣지 않습니다.">
+<meta property="og:title" content="LOG · 여행 저널 — AI Content Lab">
+<meta property="og:description" content="다섯 명이 함께 준비한 2027년 2월 오사카 3일 여행처럼, 여러 사람의 조건을 맞춰 굴러가는 준비 과정과 다녀온 뒤의 기록을 남기는 LOG 여행 저널 허브입니다.">
 <meta property="og:url" content="https://yutan0565.github.io/ai-content-lab/log/">
 <meta property="og:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LOG · 여행 저널 — AI Content Lab">
+<meta name="twitter:description" content="다섯 명이 함께 준비한 2027년 2월 오사카 3일 여행처럼, 여러 사람의 조건을 맞춰 굴러가는 준비 과정과 다녀온 뒤의 기록을 남기는 LOG 여행 저널 허브입니다.">
+<meta name="twitter:image" content="https://yutan0565.github.io/ai-content-lab/assets/og-home.png">
+<link rel="alternate" type="application/rss+xml" title="AI Content Lab" href="https://yutan0565.github.io/ai-content-lab/rss.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/style.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-00ZTC00MZP"></script>
@@ -22,22 +28,35 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-00ZTC00MZP');
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "LOG · 생활 시스템 허브",
+  "name": "LOG · 여행 저널",
   "url": "https://yutan0565.github.io/ai-content-lab/log/",
   "inLanguage": "ko-KR",
-  "isPartOf": { "@type": "WebSite", "name": "AI Content Lab", "url": "https://yutan0565.github.io/ai-content-lab/" },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "AI Content Lab",
+    "url": "https://yutan0565.github.io/ai-content-lab/"
+  },
   "breadcrumb": {
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://yutan0565.github.io/ai-content-lab/" },
-      { "@type": "ListItem", "position": 2, "name": "LOG", "item": "https://yutan0565.github.io/ai-content-lab/log/" }
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://yutan0565.github.io/ai-content-lab/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "LOG",
+        "item": "https://yutan0565.github.io/ai-content-lab/log/"
+      }
     ]
   }
 }
@@ -49,49 +68,64 @@
   <div class="wrap wide">
     <a class="brand" href="../">AI Content <span>Lab</span></a>
     <nav class="site-nav" aria-label="허브">
-      <a href="../ai/">AI</a>
-      <a href="../gear/">GEAR</a>
-      <a href="./" aria-current="page">LOG</a>
+      <a href="../ai/" data-hub="ai">AI</a>
+      <a href="../gear/" data-hub="gear">GEAR</a>
+      <a href="../log/" data-hub="log" aria-current="page">LOG</a>
     </nav>
   </div>
 </header>
 
-<main id="main" class="article">
-  <div class="wrap wide">
+<main id="main" class="article hub-page" style="--accent:var(--log);--accent-soft:var(--log-soft)">
+  <div class="wrap article-col">
     <ol class="breadcrumb" aria-label="위치">
       <li><a href="../">홈</a></li>
       <li>LOG</li>
     </ol>
-    <div class="hero" style="padding-bottom:8px">
-      <span class="eyebrow">03 · 생활 시스템 허브</span>
-      <h1>LOG · 유지관리와 생활 시스템</h1>
-      <p class="lead">차량 정비 실비용, 메일·구독 정리, 반복 업무 자동화처럼 매일 굴러가는 시스템의 실사용 기록입니다. 차량번호·주소 같은 식별 정보는 싣지 않습니다.</p>
-    </div>
 
-    <section aria-labelledby="core">
-      <h2 class="section-title" id="core">핵심 글</h2>
+    <header class="article-head">
+      <div class="card-line">
+        <span class="cat-chip cat-log">LOG · 여행 저널</span>
+        <span class="kicker k-log">TRAVEL LOG</span>
+        <span class="read-time">발행 1편</span>
+      </div>
+      <h1>LOG · 여행 저널</h1>
+      <p class="subtitle">여러 사람이 함께 준비하는 여행처럼, 조건을 맞춰 굴러가는 일의 준비 과정과 다녀온 뒤의 기록을 남깁니다.</p>
+    </header>
+
+    <section aria-labelledby="posts-h">
+      <h2 id="posts-h" class="section-title" style="font-size:21px;margin:36px 0 14px">발행한 글</h2>
       <ul class="post-list">
         <li class="post-card">
           <a href="ai-osaka-5-group-trip-guide/">
-            <span class="kicker">첫 번째 글 · 여행 준비기</span>
-            <h3>AI로 5인 오사카 여행 준비하기 — 숙소 조건 비교·한일 면세 가격표·2/20 분할 동선</h3>
-            <p>성인 5인·2박 숙소 권역별 가격대와 무료취소 조건, 한일 면세 가격표(100엔=822원), USJ·자유 일정 분할 동선, 시행착오 로그와 방문 전 재확인 체크리스트.</p>
-            <span class="meta">2026-12-30 · 약 10분</span>
+            <img src="../assets/log-osaka-hotel-districts-600.webp" width="600" height="400" alt="오사카 숙소 권역을 2박 가격대와 함께 정리한 개념도. 최종 선택은 난바·다이코쿠초 권역." loading="eager" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin-bottom:12px">
+            <span class="kicker">TRAVEL LOG 01 · 여행 준비기</span>
+            <h3>5명이서 오사카에 가려니 숙소부터 달랐다 — AI와 함께 준비한 3일 여행</h3>
+            <p>침실 5개 숙소를 찾기부터 한일 면세 가격 비교, 2/20 USJ·자유 일정 분할까지. 2027년 2월 출발 전 준비 과정의 공개 기록.</p>
+            <span class="meta">2026-12-30 발행 · 약 10분 · 2026-12-31 갱신 · 준비 중</span>
           </a>
         </li>
       </ul>
     </section>
 
-    <section aria-labelledby="topics">
-      <h2 class="section-title" id="topics">다루는 주제</h2>
+    <section aria-labelledby="topics-h">
+      <h2 id="topics-h" class="section-title" style="font-size:21px;margin:44px 0 6px">다루는 주제</h2>
       <ul class="pill-list">
-        <li>차량 정비 비용</li>
-        <li>소모품 교체 주기</li>
-        <li>메일함 정리</li>
-        <li>계정 인벤토리</li>
-        <li>생활 행정 자동화</li>
+        <li>오사카 5인 여행 준비</li>
+        <li>숙소 조건 비교</li>
+        <li>한일 면세 가격표</li>
+        <li>2·20 분할 일정</li>
+        <li>여행 전 체크리스트</li>
       </ul>
     </section>
+
+    <aside class="key-box k-log">
+      <h2>이 허브의 작성 원칙</h2>
+      <ul>
+        <li>준비 과정과 다녀온 뒤의 기록을 구분합니다. 다녀온 뒤에는 실제 지출·이동 시간으로 고쳐 씁니다.</li>
+        <li>친구 실명·예약 코드·숙소 상세 주소·결제 정보처럼 식별 정보는 싣지 않습니다.</li>
+        <li>가격은 조사 시점과 환율을 밝히고, 확정 여부를 함께 적습니다.</li>
+      </ul>
+    </aside>
   </div>
 </main>
 
@@ -99,16 +133,18 @@
   <div class="wrap wide">
     <nav aria-label="바닥글">
       <a href="../">홈</a>
-      <a href="../ai/">AI 허브</a>
-      <a href="../gear/">GEAR 허브</a>
-      <a href="./">LOG 허브</a>
+      <a href="../ai/">AI</a>
+      <a href="../gear/">GEAR</a>
+      <a href="../log/">LOG</a>
+      <a href="../rss.xml">RSS</a>
     </nav>
     <nav aria-label="정책 페이지">
       <a href="../about/">소개</a>
+      <a href="../disclosure/">제휴 고지</a>
       <a href="../privacy/">개인정보처리방침</a>
       <a href="../contact/">문의</a>
-      <a href="../disclosure/">제휴 고지</a>
     </nav>
+    <span class="footer-tagline">AI Content Lab — BUILD · WEAR · TRAVEL · 직접 경험과 측정을 기반으로 AI 보조로 작성합니다.</span>
     <span>© 2026 AI Content Lab</span>
   </div>
 </footer>
